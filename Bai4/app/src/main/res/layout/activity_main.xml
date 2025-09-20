@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvDisplay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="app Chuyển đổi nhiệt độ"
+        android:textSize="30sp"
+        android:backgroundTint="#00674F"
+        android:layout_marginBottom="30dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout
+        android:id="@+id/lr1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@+id/tvDisplay"
+        >
+        <TextView
+            android:id="@+id/tvFahrenheit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fahrenheit"
+            android:layout_weight="1"
+            android:textSize="30sp"/>
+
+        <EditText
+            android:id="@+id/edtFahrenheit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nhap nhiet do Fahrenheit: Vi du 370F"
+            />
+        <TextView
+            android:id = "@+id/tvCelsius"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="30sp"
+            android:text="Celsius"
+            android:layout_weight="1"/>
+
+        <EditText
+            android:id="@+id/edtCelsius"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nhap nhiet do Celsius: Vi du 30C"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id = "@+id/lr2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/lr1"
+
+        >
+        <Button
+            android:id="@+id/btnCelsius"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Convert to Celsius"
+            android:inputType="numberDecimal|numberSigned"
+            android:backgroundTint="#00674F"/>
+        <Button
+            android:id = "@+id/btnFahrenheit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Convert to Fahrenheit"
+            android:inputType="numberSigned|numberDecimal"
+            android:backgroundTint="#00674F"
+            android:layout_weight="1"
+            />
+
+
+    </LinearLayout>
+    <Button
+        android:id="@+id/btnClear"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Clear"
+        android:backgroundTint="#00674F"
+        app:layout_constraintTop_toBottomOf="@id/lr2"
+        />
+
+    <TextView
+        android:id = "@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Result"
+        app:layout_constraintTop_toBottomOf="@id/btnClear"
+        android:gravity="center"
+        android:textSize="40sp"
+        android:layout_marginTop="15dp"
+        android:backgroundTint="#00674F"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

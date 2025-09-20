@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+    <TextView
+        android:id="@+id/tvDisplay"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="Cac Kiểu lập trình sự kiện"
+        android:textSize="30sp"
+        android:gravity="center"
+        android:padding="15dp"
+        android:textStyle="italic"
+        app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/tvDisplay"
+
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            >
+
+            <TextView
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="So a: "
+                android:textSize="20sp"
+
+                />
+            <EditText
+                android:id="@+id/edtSoA"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="2.5"
+                android:inputType="numberSigned|numberDecimal"
+                android:hint="Nhap so a"/>
+
+
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            >
+
+            <TextView
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="So b: "
+                android:textSize="20sp"
+
+                />
+            <EditText
+                android:id="@+id/edtSoB"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="2.5"
+                android:inputType= "numberSigned|numberDecimal"
+                android:hint="Nhap so b"/>
+
+
+
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ket qua"
+            android:gravity="center"
+            android:textSize="20sp"
+            android:textStyle="italic"
+            android:layout_marginTop="15dp"/>
+
+        <Button
+            android:id="@+id/btnTong"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tổng 2 số"
+            android:backgroundTint="#00674F"
+            />
+        <Button
+            android:id="@+id/btnHieu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#00674F"
+            android:text="Hiệu 2 số"
+            />
+        <Button
+            android:id="@+id/btnTich"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tích 2 số"
+            android:backgroundTint="#00674F"
+            />
+        <Button
+            android:id="@+id/btnThuong"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#00674F"
+            android:text="Thương 2 số"
+            />
+        <Button
+            android:id="@+id/btnUoc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#00674F"
+            android:text="Ước số chung lớn nhất"/>
+        <Button
+            android:id="@+id/btnThoat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Thoát chương trình"
+            android:layout_marginTop="50dp"
+            android:backgroundTint="#E32227"/>
+    </LinearLayout>
+  </androidx.constraintlayout.widget.ConstraintLayout>
